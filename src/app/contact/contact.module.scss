@@ -1,0 +1,292 @@
+@use '../../styles/variables' as *;
+
+// ─── Hero ─────────────────────────────────────────────────────────────────────
+
+.hero {
+  position: relative;
+  height: 260px;
+  overflow: hidden;
+  background: #1a3a2a;
+
+  @media (min-width: $bp-md) {
+    height: 360px;
+  }
+
+  @media (min-width: $bp-lg) {
+    height: 450px;
+  }
+}
+
+.heroBg {
+  position: absolute;
+  inset: 0;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 30%;
+  }
+}
+
+.heroOverlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.2);
+}
+
+// ─── Contact section ──────────────────────────────────────────────────────────
+
+.contactSection {
+  background: $color-cream;
+  padding: 48px 20px;
+
+  @media (min-width: $bp-md) {
+    padding: 56px 40px;
+  }
+
+  @media (min-width: $bp-lg) {
+    padding: 56px 120px;
+  }
+}
+
+.contactInner {
+  max-width: $container-max;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+
+  @media (min-width: $bp-md) {
+    flex-direction: row;
+    gap: 20px;
+    align-items: flex-start;
+  }
+}
+
+// ─── Contact info ─────────────────────────────────────────────────────────────
+
+.contactInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+
+  @media (min-width: $bp-md) {
+    width: 320px;
+    flex-shrink: 0;
+  }
+
+  @media (min-width: $bp-lg) {
+    width: 386px;
+  }
+}
+
+.contactItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 16px;
+}
+
+.contactIconWrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba($color-green, 0.25);
+  flex-shrink: 0;
+
+  svg {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+.contactItemBody {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.contactItemLabel {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 22px;
+  color: $color-black;
+}
+
+.contactItemValue {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 22px;
+  color: $color-black;
+
+  @media (min-width: $bp-md) {
+    font-size: 16px;
+  }
+}
+
+// ─── Form ─────────────────────────────────────────────────────────────────────
+
+.formWrap {
+  background: $color-white;
+  padding: 24px;
+  flex: 1;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.formFields {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.formInput,
+.formTextarea {
+  width: 100%;
+  background: $color-input-bg;
+  border: 1px solid $color-border;
+  padding: 14px 16px;
+  font-size: 15px;
+  font-weight: 400;
+  font-family: inherit;
+  line-height: 22px;
+  color: $color-black;
+  outline: none;
+  transition: border-color $transition-base;
+
+  @media (min-width: $bp-md) {
+    font-size: 16px;
+    padding: 16px;
+  }
+
+  &::placeholder {
+    color: $color-placeholder;
+  }
+
+  &:focus {
+    border-color: $color-green;
+  }
+}
+
+.formTextarea {
+  height: 120px;
+  resize: none;
+}
+
+.formError {
+  font-size: 14px;
+  color: #d32f2f;
+  line-height: 20px;
+}
+
+.formDisclaimer {
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 20px;
+  color: $color-placeholder;
+
+  @media (min-width: $bp-md) {
+    font-size: 14px;
+  }
+
+  a {
+    color: $color-black;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+}
+
+// ─── Success state ────────────────────────────────────────────────────────────
+
+.formSuccess {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 48px 24px;
+  text-align: center;
+  min-height: 280px;
+}
+
+.formSuccessTitle {
+  font-size: 24px;
+  font-weight: 700;
+  color: $color-green;
+  line-height: 28px;
+}
+
+.formSuccessText {
+  font-size: 16px;
+  font-weight: 400;
+  color: $color-black;
+  line-height: 22px;
+  max-width: 320px;
+}
+
+.formSuccessReset {
+  font-size: 14px;
+  font-weight: 500;
+  color: $color-green;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+  background: none;
+  border: none;
+  font-family: inherit;
+
+  &:hover {
+    opacity: 0.7;
+  }
+}
+
+// ─── Map ──────────────────────────────────────────────────────────────────────
+
+.mapSection {
+  padding: 56px 20px;
+  background: $color-white;
+
+  @media (min-width: $bp-md) {
+    padding: 56px 40px;
+  }
+
+  @media (min-width: $bp-lg) {
+    padding: 56px 120px;
+  }
+}
+
+.mapInner {
+  max-width: $container-max;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+}
+
+.mapHeading {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 32px;
+  color: $color-black;
+  text-align: center;
+
+  @media (min-width: $bp-md) {
+    font-size: 26px;
+  }
+}
+
+.mapImg {
+  width: 100%;
+  max-width: 996px;
+  height: auto;
+  display: block;
+}

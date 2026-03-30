@@ -1,0 +1,172 @@
+@use '../styles/variables' as *;
+
+// ─── Page wrapper ─────────────────────────────────────────────────────────────
+
+.page {
+  background: $color-white;
+}
+
+// ─── Hero / page title ────────────────────────────────────────────────────────
+
+.hero {
+  background: $color-light-yellow;
+  padding: 80px 20px 48px;
+
+  @media (min-width: $bp-md) {
+    padding: 100px 40px 56px;
+  }
+
+  @media (min-width: $bp-lg) {
+    padding: 120px 120px 64px;
+  }
+}
+
+.heroInner {
+  max-width: $container-max;
+  margin: 0 auto;
+}
+
+.tag {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: $color-gold;
+  margin-bottom: 12px;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.15;
+  color: $color-black;
+
+  @media (min-width: $bp-md) {
+    font-size: 44px;
+  }
+
+  @media (min-width: $bp-lg) {
+    font-size: 52px;
+  }
+}
+
+.meta {
+  margin-top: 16px;
+  font-size: 14px;
+  color: $color-black;
+  opacity: 0.5;
+}
+
+// ─── Content body ─────────────────────────────────────────────────────────────
+
+.body {
+  padding: 48px 20px 80px;
+
+  @media (min-width: $bp-md) {
+    padding: 64px 40px 100px;
+  }
+
+  @media (min-width: $bp-lg) {
+    padding: 80px 120px 120px;
+  }
+}
+
+.bodyInner {
+  max-width: 800px;
+}
+
+// ─── Section ──────────────────────────────────────────────────────────────────
+
+.section {
+  & + & {
+    margin-top: 48px;
+    padding-top: 48px;
+    border-top: 1px solid $color-border;
+  }
+}
+
+.sectionHeading {
+  font-size: 20px;
+  font-weight: 700;
+  color: $color-green;
+  margin-bottom: 16px;
+
+  @media (min-width: $bp-md) {
+    font-size: 22px;
+  }
+}
+
+.sectionBody {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.para {
+  font-size: 15px;
+  line-height: 1.75;
+  color: $color-black;
+  opacity: 0.85;
+
+  @media (min-width: $bp-md) {
+    font-size: 16px;
+  }
+}
+
+.list {
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  li {
+    font-size: 15px;
+    line-height: 1.75;
+    color: $color-black;
+    opacity: 0.85;
+
+    @media (min-width: $bp-md) {
+      font-size: 16px;
+    }
+  }
+}
+
+// ─── Contact callout ──────────────────────────────────────────────────────────
+
+.callout {
+  margin-top: 56px;
+  padding: 28px 24px;
+  background: $color-light-yellow;
+  border-left: 4px solid $color-green;
+  border-radius: 4px;
+
+  @media (min-width: $bp-md) {
+    padding: 32px 32px;
+  }
+}
+
+.calloutHeading {
+  font-size: 16px;
+  font-weight: 700;
+  color: $color-black;
+  margin-bottom: 8px;
+}
+
+.calloutBody {
+  font-size: 15px;
+  line-height: 1.7;
+  color: $color-black;
+  opacity: 0.75;
+
+  a {
+    color: $color-green;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+
+    &:hover {
+      color: darken($color-green, 10%);
+    }
+  }
+}

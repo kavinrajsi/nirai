@@ -1,0 +1,211 @@
+@use '../styles/variables' as *;
+
+.main {
+  min-height: calc(100vh - 64px);
+  background: $color-light-yellow;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 20px;
+
+  @media (min-width: $bp-md) {
+    min-height: calc(100vh - 88px);
+    padding: 80px 40px;
+  }
+}
+
+.inner {
+  max-width: 860px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+
+  @media (min-width: $bp-md) {
+    flex-direction: row;
+    gap: 60px;
+    align-items: center;
+  }
+}
+
+// ─── Illustration ──────────────────────────────────────────────────────────────
+
+.illustration {
+  flex-shrink: 0;
+  width: 240px;
+
+  @media (min-width: $bp-md) {
+    width: 300px;
+  }
+
+  @media (min-width: $bp-lg) {
+    width: 340px;
+  }
+}
+
+.building {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+// ─── Content ──────────────────────────────────────────────────────────────────
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+
+  @media (min-width: $bp-md) {
+    align-items: flex-start;
+    text-align: left;
+  }
+}
+
+.code {
+  font-size: 72px;
+  font-weight: 700;
+  line-height: 1;
+  color: $color-green;
+  letter-spacing: -2px;
+
+  @media (min-width: $bp-md) {
+    font-size: 96px;
+  }
+}
+
+.heading {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: $color-black;
+  margin-top: 4px;
+
+  @media (min-width: $bp-md) {
+    font-size: 32px;
+  }
+}
+
+.body {
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 24px;
+  color: $color-black;
+  opacity: 0.75;
+  max-width: 360px;
+  margin-top: 4px;
+
+  @media (min-width: $bp-md) {
+    font-size: 16px;
+    max-width: 400px;
+  }
+}
+
+// ─── Actions ──────────────────────────────────────────────────────────────────
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin-top: 12px;
+  width: 100%;
+
+  @media (min-width: $bp-sm) {
+    flex-direction: row;
+    width: auto;
+  }
+
+  @media (min-width: $bp-md) {
+    justify-content: flex-start;
+  }
+}
+
+// ─── Primary button (mirrors CtaButton inline) ────────────────────────────────
+
+.btnPrimary {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  height: 48px;
+  border-radius: 4px;
+  text-decoration: none;
+  width: 100%;
+
+  @media (min-width: $bp-sm) {
+    width: auto;
+  }
+
+  &:hover .btnGold {
+    transform: translateX(0);
+  }
+}
+
+.btnGold {
+  position: absolute;
+  inset: 0;
+  background: $color-gold;
+  transform: translateX(-100%);
+  transition: transform 0.3s ease;
+  z-index: 1;
+}
+
+.btnGreen {
+  position: absolute;
+  inset: 0;
+  background: $color-green;
+  z-index: 0;
+}
+
+.btnContent {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 24px;
+  height: 100%;
+  font-size: 15px;
+  font-weight: 600;
+  color: #fff;
+  white-space: nowrap;
+}
+
+.btnLabel {
+  line-height: 1;
+}
+
+// ─── Outline button ───────────────────────────────────────────────────────────
+
+.btnOutline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 48px;
+  padding: 0 24px;
+  border-radius: 4px;
+  border: 1.5px solid $color-green;
+  font-size: 15px;
+  font-weight: 600;
+  color: $color-green;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.2s ease, color 0.2s ease;
+  width: 100%;
+  box-sizing: border-box;
+
+  @media (min-width: $bp-sm) {
+    width: auto;
+  }
+
+  &:hover {
+    background: $color-green;
+    color: #fff;
+  }
+}
